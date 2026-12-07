@@ -1,78 +1,102 @@
 # EPISTALYX
 
-**Scientific Intelligence and Verifiable Computing**
+**Scientific Intelligence, Quantitative Research and Verifiable Computing**
 
-RAVENSCROFT INDUSTRIES Research Program 01/10  
-Generation IV | Established December 2026
+RAVENSCROFT INDUSTRIES  
+Research Program 01/10 | Generation IV | December 2026
 
 ## Overview
 
-EPISTALYX is an independent research initiative exploring the foundations of reliable scientific computation, mathematical modeling and artificial intelligence.
+EPISTALYX is an independent research initiative investigating the reliability of computational systems across quantitative finance, digital assets, blockchain engineering, cryptography and scientific computing.
 
-The project investigates how computational results can be evaluated against explicit assumptions, mathematical references, documented evidence and reproducible experiments. Its long-term objective is to develop a modular research environment in which scientific calculations and machine-generated claims can be examined, tested and traced to their supporting evidence.
+The program examines how numerical results, mathematical models and machine-generated claims can be evaluated against explicit assumptions, independent reference calculations and reproducible evidence. Its long-term objective is a modular research environment for computation, scientific reasoning and verification.
 
-## Research Scope
+## Research Priorities
 
-- Numerical methods, mathematical modeling and scientific computing
-- Symbolic reasoning and independent computational verification
-- Machine learning and uncertainty quantification
-- Scientific data provenance and reproducibility
-- Research record integrity and post-quantum digital trust
-- Scientific visualization and computational performance
+| Domain | Research focus |
+| --- | --- |
+| Quantitative Finance | Statistical estimation, time series, numerical optimization, risk modeling and reproducible simulation |
+| Financial Computing | Monetary representation, rounding policies, accounting consistency and numerical precision |
+| Digital Assets and Blockchain | Transaction arithmetic, deterministic computation, ledger invariants and data provenance |
+| Cryptography and Digital Trust | Mathematical foundations, cryptographic agility, research record integrity and post-quantum standards |
+| Quantum Computing | Quantum information, classical simulation and computational resource analysis |
+| Scientific Intelligence | Machine learning, symbolic reasoning, uncertainty quantification and independent verification |
+| Computational Engineering | Numerical methods, mathematical physics, scientific visualization and hardware performance |
 
-These areas define the proposed research scope rather than existing system capabilities.
+Finance, digital assets, blockchain and quantitative research are the initial priorities. The broader scientific and engineering scope remains part of the long-term program.
 
-## Strategic Research Priorities
+## Active Research
 
-The initial emphasis is numerical reliability in financial computing, quantitative research and blockchain systems. These applications provide concrete problems in arithmetic precision, deterministic computation, rounding policy, accounting consistency and reproducible analysis.
+### R001: Numerical Accuracy in Elementary Computational Systems
 
-- Financial computing: monetary representation, cash flow arithmetic and numerical consistency
-- Quantitative finance: statistical estimation, time series, risk modeling and reproducible simulation
-- Blockchain engineering: transaction amount representation, ledger invariants and data integrity
-- Cryptography: mathematical foundations, cryptographic agility and post-quantum standards
-- Scientific AI: independently evaluated models and evidence-based computational verification
+**Research cycle:** December 2026  
+**Status:** Proposed
 
-Research will begin with synthetic or appropriately licensed data. Live trading, custody of digital assets and production cryptography are outside the initial scope.
+R001 investigates numerical representation, elementary arithmetic, rounding behavior, computational error and test methodology.
 
-## Current Research
+The proposed study compares binary floating-point arithmetic, decimal arithmetic and scaled integer representations under explicitly defined precision and rounding policies. Exact rational calculations may serve as an independent reference where applicable.
 
-**R001 | Numerical Accuracy in Elementary Computational Systems**
+The initial application is synthetic monetary arithmetic relevant to financial software and digital asset accounting.
 
-December 2026
+Planned evaluation:
 
-The first research cycle will investigate numerical representation, elementary arithmetic, rounding behavior, computational error and test methodology.
+- Absolute error and relative error where defined
+- Representation and rounding behavior
+- Boundary conditions and invalid inputs
+- Deterministic results under specified execution conditions
+- Agreement with independent reference calculations
 
-The intended deliverables are independently implemented numerical routines, documented test cases, comparisons with reference calculations and a reproducible technical report. Experimental results and conclusions have not yet been established.
+Intended deliverables include independently implemented routines, documented test cases, reproducible experiments and a technical report. No experimental results or conclusions are claimed.
 
-The planned comparison includes binary floating-point arithmetic, decimal arithmetic and integer representations of monetary amounts. Accuracy, rounding behavior, boundary conditions and reproducibility will be evaluated against explicit reference calculations.
+## Engineering Architecture
+
+The following research groups describe proposed capabilities, not implemented software.
+
+| Research layer | Components |
+| --- | --- |
+| Computational foundations | CORE, MATHEMATICA, LOGICA |
+| Scientific modeling | PHYSICA, SIMULACRA |
+| Quantitative research | QUANTERA, CHRONOS |
+| Intelligence and knowledge | COGNITION, NEXORA |
+| Verification and evaluation | EVIDENCE, BENCHMARK LAB |
+| Digital trust | LEDGER, AETERNUM |
+| Computing and presentation | SILICON, RENDER, STUDIO |
+
+Components are intended to remain independently testable. Scientific verification must not depend on the availability of an AI model or a distributed ledger.
 
 ## Engineering Principles
 
 - Derive mathematical foundations before implementation.
-- Define assumptions, limitations and acceptance criteria explicitly.
-- Compare proposed methods with established references.
-- Record experimental failures as well as successful results.
-- Distinguish scientific validity from cryptographic integrity.
+- Establish assumptions, baselines and acceptance criteria before experiments.
+- Measure accuracy, uncertainty and limitations against independent references.
+- Record failed experiments alongside successful results.
+- Distinguish cryptographic integrity from scientific validity.
 - Preserve reproducibility, research integrity and responsible development.
 
 ## Development Status
 
-EPISTALYX is in its initial research and design phase. No validated software release, performance benchmark or scientific discovery is claimed at this stage.
+EPISTALYX is in its initial research and design phase. No validated software release, measured performance advantage or scientific discovery is claimed.
 
-The initial development milestone, GENESIS, focuses on elementary numerical computation and independent testing. A limited, reproducible demonstrator is targeted for April 1, 2027, subject to demonstrated technical readiness.
+The initial milestone, GENESIS, focuses on elementary numerical computation and independent testing. A limited, reproducible demonstrator is targeted for April 1, 2027, subject to demonstrated technical readiness.
+
+Research begins with synthetic or appropriately licensed data in controlled environments. Live trading, digital asset custody, production cryptography and physical quantum processor development are outside the initial scope.
 
 ## Research References
 
-- [Python Documentation: Floating-Point Arithmetic](https://docs.python.org/3/tutorial/floatingpoint.html)
+- [Python: Floating-Point Arithmetic](https://docs.python.org/3/tutorial/floatingpoint.html)
+- [Python: Decimal Arithmetic](https://docs.python.org/3/library/decimal.html)
 - [MIT OpenCourseWare: Introduction to Computer Science and Programming in Python](https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/)
-- [Python Documentation: Decimal Arithmetic](https://docs.python.org/3/library/decimal.html)
 - [Bitcoin Core: Monetary Amount Representation](https://github.com/bitcoin/bitcoin/blob/master/src/consensus/amount.h)
-- [W3C PROV Data Model](https://www.w3.org/TR/prov-dm/)
+- [Ethereum: Transaction Representation](https://ethereum.org/developers/docs/transactions/)
+- [NIST: Post-Quantum Cryptography Standards](https://csrc.nist.gov/Projects/post-quantum-cryptography)
+- [W3C: PROV Data Model](https://www.w3.org/TR/prov-dm/)
+
+These are initial technical references, not evidence of original research findings or institutional endorsement.
 
 ## Authorship and Transparency
 
-This repository documents the development of an independent engineering and scientific research portfolio maintained by Adrian Marshall Ravenscroft.
+Maintained by Adrian Marshall Ravenscroft as part of an independent engineering and scientific research portfolio.
 
-This initial repository description was prepared with AI assistance. Subsequent research contributions, implementations and experimental findings will document their authorship, methods and supporting evidence.
+This repository description was prepared with AI assistance. Research contributions, implementations and experimental findings will document their authorship, methods, evidence and relevant assistance.
 
-The project is intended for civilian scientific and industrial research. It does not claim institutional affiliation, academic endorsement or commercial readiness.
+The program is intended for civilian scientific and industrial research. It does not claim institutional affiliation, academic endorsement or commercial readiness.
