@@ -1,13 +1,13 @@
 # EPISTALYX
 
-**Quantitative Research, Digital Trust and Verifiable Scientific Computing**
+**Quantitative Finance, Cryptographic Systems and Verifiable Scientific Intelligence**
 
 RAVENSCROFT INDUSTRIES  
 Research Program 01 of 10 | Generation IV
 
 ## Research mandate
 
-EPISTALYX is an independent research initiative investigating the reliability of computational systems in quantitative finance, digital assets, blockchain engineering, cryptography and scientific computing.
+EPISTALYX is an independent scientific and engineering research initiative focused on computational reliability in quantitative finance, digital assets, blockchain engineering, cryptography, quantum information science and artificial intelligence.
 
 Its central research question is how numerical results, mathematical models and machine-generated claims can be evaluated against explicit assumptions, independent reference calculations and reproducible evidence.
 
@@ -19,13 +19,31 @@ The long-term objective is a modular scientific computing environment in which c
 | --- | --- |
 | Quantitative finance | Statistical estimation, time series, optimization, stochastic modeling and risk analysis |
 | Financial computing | Monetary representation, numerical precision, rounding policies and accounting consistency |
-| Digital assets and blockchain | Transaction arithmetic, deterministic computation, ledger invariants and data provenance |
-| Cryptography and digital trust | Cryptographic foundations, algorithm agility, record integrity and post-quantum standards |
+| Digital assets and blockchain | Transaction arithmetic, protocol economics, deterministic computation, ledger invariants and data provenance |
+| Cryptography and digital trust | Cryptographic foundations, blockchain security, algorithm agility, record integrity and post-quantum standards |
 | Quantum computing | Quantum information, classical simulation and computational resource analysis |
 | Scientific intelligence | Machine learning, symbolic reasoning, uncertainty quantification and independent verification |
 | Computational engineering | Numerical methods, mathematical physics, scientific simulation, visualization and computing hardware |
+| Secure computing | Software assurance, authorized security research, reproducibility and trustworthy system design |
 
 Quantitative finance, digital assets, blockchain and cryptography are the initial research priorities. The broader scientific and engineering mandate remains part of the long-term program.
+
+## Broader research portfolio
+
+EPISTALYX is Program 01 of a proposed ten-program research portfolio. Its core responsibility is scientific computing and verification. The wider portfolio retains independent research interests across the following disciplines.
+
+| Discipline | Research context |
+| --- | --- |
+| Digital hardware and computer engineering | FPGA, ASIC, RTL, VLSI, embedded systems and hardware assurance |
+| Systems engineering | Operating systems, firmware, computer architecture and secure software |
+| Cybersecurity and intelligence analysis | Authorized security research, reverse engineering, cryptography, cyber threat intelligence and analytical methods |
+| Space and aerospace science | Civilian aerospace, space science, physics and scientific measurement |
+| Photonics and instrumentation | Optics, RF, digital signal processing, imaging and metrology |
+| Human factors and biomedical science | Civilian wearables, ergonomics, biosignals and human-machine interfaces |
+| Materials science | Advanced materials, smart textiles and manufacturing research |
+| Defense industry studies | Ethics, governance, regulatory responsibilities and engineering quality |
+
+These disciplines are broader portfolio interests rather than implemented EPISTALYX capabilities. Independent programs retain their own scope, validation criteria and safety boundaries. Shared research documentation does not imply operational integration.
 
 ## Active research
 
@@ -106,6 +124,6 @@ These resources are starting points for research, not evidence of original findi
 
 Maintained by Adrian Marshall Ravenscroft as part of an independent engineering and scientific research portfolio.
 
-This repository description was prepared with AI assistance. Research contributions, implementations and experimental findings will document their authorship, methods, evidence and relevant assistance.
+This repository description was prepared and revised with AI assistance at the maintainer's request. Research contributions, implementations and experimental findings will document their authorship, methods, evidence and relevant assistance.
 
 EPISTALYX is intended for civilian scientific and industrial research. No institutional affiliation, academic endorsement or commercial readiness is claimed.
